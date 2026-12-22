@@ -1,0 +1,52 @@
+.photo {
+  margin: 0;
+}
+
+.frame {
+  position: relative;
+  overflow: hidden;
+  background: #e9e2d6;
+  border-radius: 20px;
+  aspect-ratio: 4 / 3;
+}
+
+.tall {
+  aspect-ratio: 4 / 5;
+}
+
+.taller {
+  aspect-ratio: 3 / 4;
+}
+
+.wide {
+  aspect-ratio: 16 / 10;
+}
+
+.pano {
+  aspect-ratio: 21 / 9;
+}
+
+.square {
+  aspect-ratio: 1;
+}
+
+.bleed {
+  border-radius: 0;
+}
+
+.compact {
+  border-radius: 12px;
+}
+
+.image {
+  object-fit: cover;
+  filter: saturate(0.82);
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.credit {
+  margin-top: 6px;
+  font-size: 10px;
+  color: var(--drift);
+  letter-spacing: -0.01em;
+}

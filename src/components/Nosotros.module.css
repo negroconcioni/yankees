@@ -1,0 +1,63 @@
+.workTitle {
+  max-width: 12em;
+  margin-bottom: 56px;
+}
+
+.quotesHead {
+  margin-bottom: 40px;
+}
+
+.quotesHead p {
+  font-size: 12px;
+  color: var(--pebble);
+  letter-spacing: -0.02em;
+  max-width: none;
+}
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.quotes figure {
+  margin: 0;
+  background: var(--white);
+  border-radius: var(--r);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+}
+
+.quotes blockquote {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.quotes figcaption {
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 12px;
+  color: var(--pebble);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 5vw, 80px);
+}
+
+@media (max-width: 860px) {
+  .quotes {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+}

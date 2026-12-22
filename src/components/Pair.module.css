@@ -1,0 +1,23 @@
+.pair {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(32px, 6vw, 120px);
+  align-items: end;
+}
+
+.lg {
+  max-width: 12em;
+}
+
+.side p {
+  font-size: 20px;
+  color: var(--muted);
+  max-width: 30em;
+}
+
+@media (max-width: 860px) {
+  .pair {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+}
